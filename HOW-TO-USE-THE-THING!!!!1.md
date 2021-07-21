@@ -1,0 +1,4 @@
+* STEP 0: Before you even download a release, you need to download a SEGA Genesis emulator. I use a modded version of [GENS](http://gens.me/) for developer purposes, but you can use whatever you want because your computer is your's.
+* STEP 1: Once you have that, _then_ you can get yourself a release, a saucy ZIP file (build_x.xx.xx), and unzip it. The game itself, `clinkingbottles_build-x.xx.xx`, is in what's known as `.bin` file. Keep that in mind for the next step.
+* STEP 2: So now that you have an emulator and the game, it's time to play! (More like listen lol) Set up and open your emulator of choice. Do whatever it takes to find a "load ROM" option. Genesis-specific ROMS are `.smd`, `.gen` and I *think* `.68k` works too, but MY game uses the `.bin` file type (which works just as well), so just find the game and take it for a spin!
+* STEP 3: Have fun listening and know that *changes will be made.*
